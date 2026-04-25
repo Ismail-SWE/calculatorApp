@@ -1,4 +1,5 @@
 # calculatorApp
+
 # JavaScript Calculator
 
 A simple and clean calculator built with vanilla HTML, CSS, and JavaScript.
@@ -35,7 +36,7 @@ Users are able to:
 ### Links
 
 - Solution URL: [GitHub](https://github.com/Ismail-SWE/calculator)
-- Live Site URL: [GitHub Pages](https://ismail-swe.github.io/calculator)
+- Live Site URL: [GitHub Pages](https://ismail-swe.github.io/calculatorApp/)
 
 ---
 
@@ -82,7 +83,7 @@ body {
 The display input uses `readonly` so the user cannot type into it directly — they can only interact through the buttons.
 
 ```html
-<input id="display" readonly>
+<input id="display" readonly />
 ```
 
 #### 4. Inline `onclick` event handlers
@@ -122,8 +123,12 @@ function calculate() {
 I used `hsl()` color values for the calculator's dark theme, which makes it easy to adjust lightness for hover and active states.
 
 ```css
-button { background-color: hsl(0, 0%, 30%); }
-button:hover { background-color: hsl(0, 0%, 40%); }
+button {
+  background-color: hsl(0, 0%, 30%);
+}
+button:hover {
+  background-color: hsl(0, 0%, 40%);
+}
 ```
 
 ### Continued development
